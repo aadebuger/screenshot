@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - SmartShot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0e1a;--surface:#111827;--border:#1e293b;--text:#e2e8f0;--dim:#94a3b8;--accent:#3b82f6;--gradient:linear-gradient(135deg,#3b82f6,#06b6d4)}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.container{max-width:720px;margin:0 auto;padding:0 24px}
+nav{padding:20px 0;border-bottom:1px solid var(--border)}
+nav .container{display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:20px;font-weight:700;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+nav ul{list-style:none;display:flex;gap:24px}
+nav ul a{color:var(--dim);font-size:14px;font-weight:500;transition:color .2s}
+nav ul a:hover{color:var(--text);text-decoration:none}
+.content{padding:48px 0 80px}
+.content h1{font-size:32px;font-weight:700;margin-bottom:8px}
+.updated{font-size:13px;color:var(--dim);margin-bottom:40px}
+.content h2{font-size:20px;font-weight:700;margin-top:36px;margin-bottom:12px;padding-top:20px;border-top:1px solid var(--border)}
+.content h2:first-of-type{border-top:none;padding-top:0}
+.content p{color:var(--dim);margin-bottom:16px;font-size:15px}
+.content ul{color:var(--dim);margin-bottom:16px;padding-left:24px;font-size:15px}
+.content li{margin-bottom:6px}
+.content strong{color:var(--text)}
+footer{padding:40px 0;border-top:1px solid var(--border);text-align:center}
+footer p{font-size:13px;color:var(--dim)}
+footer .links{margin-bottom:12px;display:flex;justify-content:center;gap:24px}
+footer .links a{color:var(--dim);font-size:13px}
+@media(max-width:600px){.content{padding:32px 0 60px}.content h1{font-size:26px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="index.html" class="logo">SmartShot</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="support.html">Support</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="content">
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: March 2026</p>
+
+    <h2>Overview</h2>
+    <p>SmartShot ("the App") is developed and operated by an independent developer. We are committed to protecting your privacy. This Privacy Policy explains how the App handles your information.</p>
+
+    <h2>Data Collection</h2>
+    <p><strong>SmartShot does not collect, store, or transmit any personal data.</strong></p>
+    <p>Specifically, the App does not collect:</p>
+    <ul>
+      <li>Personal identification information (name, email, phone number)</li>
+      <li>Location data</li>
+      <li>Usage analytics or tracking data</li>
+      <li>Device identifiers or advertising IDs</li>
+      <li>Browsing history or web content</li>
+      <li>Screenshots or captured images</li>
+    </ul>
+
+    <h2>Local Processing</h2>
+    <p>All operations in SmartShot are performed entirely on your device:</p>
+    <ul>
+      <li><strong>Web browsing</strong> is handled by the system WebKit engine. Web pages are loaded directly from their servers to your device.</li>
+      <li><strong>Screenshots and captures</strong> are generated locally on your device.</li>
+      <li><strong>Text extraction</strong> is processed on-device using JavaScript injection into the local WebView.</li>
+      <li><strong>Image splitting and PDF generation</strong> are performed locally using iOS system frameworks.</li>
+      <li><strong>Screenshot history</strong> is stored only in the app's local sandbox on your device.</li>
+    </ul>
+    <p>No data is sent to any external server, cloud service, or third-party analytics platform.</p>
+
+    <h2>Photo Library Access</h2>
+    <p>The App requests permission to access your Photo Library solely for the purpose of saving screenshots and split images that you explicitly choose to save. This permission is optional and can be revoked at any time through iOS Settings.</p>
+
+    <h2>Third-Party Services</h2>
+    <p>SmartShot does not integrate any third-party SDKs, analytics services, advertising networks, or crash reporting tools. The App does not share any data with third parties.</p>
+
+    <h2>Data Storage</h2>
+    <p>The App stores the following data locally on your device:</p>
+    <ul>
+      <li><strong>Screenshot history:</strong> Thumbnails and metadata of captured screenshots, stored in the app's Documents directory.</li>
+      <li><strong>User preferences:</strong> Settings such as image quality and wait time, stored using iOS UserDefaults.</li>
+    </ul>
+    <p>All locally stored data is removed when you delete the App.</p>
+
+    <h2>Share Extension</h2>
+    <p>The SmartShot Share Extension allows you to send URLs from other apps (such as Safari) to SmartShot. The shared URL is passed to the main app through a local App Group container on your device. No URLs are transmitted to any external server.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>SmartShot does not knowingly collect any information from children under the age of 13. The App does not require any personal information to function.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated revision date. We encourage you to review this page periodically.</p>
+
+    <h2>Contact</h2>
+    <p>If you have any questions or concerns about this Privacy Policy, please contact us at:</p>
+    <p><a href="mailto:support@example.com">support@example.com</a></p>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+    </div>
+    <p>&copy; 2024 SmartShot. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support - SmartShot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0e1a;--surface:#111827;--border:#1e293b;--text:#e2e8f0;--dim:#94a3b8;--accent:#3b82f6;--accent2:#06b6d4;--gradient:linear-gradient(135deg,#3b82f6,#06b6d4)}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.container{max-width:720px;margin:0 auto;padding:0 24px}
+nav{padding:20px 0;border-bottom:1px solid var(--border)}
+nav .container{display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:20px;font-weight:700;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+nav ul{list-style:none;display:flex;gap:24px}
+nav ul a{color:var(--dim);font-size:14px;font-weight:500;transition:color .2s}
+nav ul a:hover{color:var(--text);text-decoration:none}
+.content{padding:48px 0 80px}
+.content h1{font-size:32px;font-weight:700;margin-bottom:8px}
+.subtitle{font-size:16px;color:var(--dim);margin-bottom:40px}
+.content h2{font-size:20px;font-weight:700;margin-top:36px;margin-bottom:12px;padding-top:20px;border-top:1px solid var(--border)}
+.content h2:first-of-type{border-top:none;padding-top:0}
+.content h3{font-size:16px;font-weight:700;margin-top:20px;margin-bottom:8px;color:var(--accent2)}
+.content p{color:var(--dim);margin-bottom:16px;font-size:15px}
+.content ol,.content ul{color:var(--dim);margin-bottom:16px;padding-left:24px;font-size:15px}
+.content li{margin-bottom:6px}
+.content strong{color:var(--text)}
+.content code{background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:2px 6px;font-size:13px;font-family:'JetBrains Mono',monospace;color:var(--accent2)}
+
+/* Contact card */
+.contact-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:32px;margin-top:32px;text-align:center}
+.contact-card h3{color:var(--text);margin-bottom:12px;font-size:18px}
+.contact-card p{margin-bottom:16px}
+.contact-btn{display:inline-flex;align-items:center;gap:8px;background:var(--gradient);color:#fff;padding:12px 28px;border-radius:100px;font-size:15px;font-weight:600;transition:opacity .2s}
+.contact-btn:hover{opacity:.9;text-decoration:none}
+
+/* FAQ accordion */
+.faq{margin-top:24px}
+.faq details{background:var(--surface);border:1px solid var(--border);border-radius:12px;margin-bottom:10px;overflow:hidden}
+.faq summary{padding:16px 20px;font-size:15px;font-weight:600;cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;transition:background .2s}
+.faq summary:hover{background:rgba(59,130,246,.05)}
+.faq summary::after{content:'+';font-size:20px;color:var(--dim);font-weight:400;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg);color:var(--accent)}
+.faq .answer{padding:0 20px 16px;color:var(--dim);font-size:14px;line-height:1.6}
+
+footer{padding:40px 0;border-top:1px solid var(--border);text-align:center}
+footer p{font-size:13px;color:var(--dim)}
+footer .links{margin-bottom:12px;display:flex;justify-content:center;gap:24px}
+footer .links a{color:var(--dim);font-size:13px}
+@media(max-width:600px){.content{padding:32px 0 60px}.content h1{font-size:26px}nav ul{gap:16px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="index.html" class="logo">SmartShot</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="support.html">Support</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="content">
+  <div class="container">
+    <h1>Support</h1>
+    <p class="subtitle">Find answers to common questions or get in touch with us.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq">
+      <details>
+        <summary>How do I capture a specific section of a web page?</summary>
+        <div class="answer">
+          <p>Tap the <strong>Select</strong> button in the bottom toolbar to activate block detection mode. SmartShot will scan the page and detect all HTML elements. Then simply tap on any element to select it. The selection automatically snaps to the nearest block boundary. You can select multiple blocks, then tap <strong>Capture</strong> to screenshot the combined area.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How do I take a full-page long screenshot?</summary>
+        <div class="answer">
+          <p>Tap the <strong>Full Page</strong> button and choose <strong>Export as Long Image</strong>. SmartShot will automatically scroll through the entire page, capture each section, and stitch them together into a single long image. A progress overlay shows the real-time capture status.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>What is the difference between 9-Grid and Horizontal Slice?</summary>
+        <div class="answer">
+          <p><strong>9-Grid</strong> splits your image into a grid layout (2x2, 3x3, etc.), ideal for posting square images on social media. <strong>Horizontal Slice</strong> cuts a long screenshot into equal-height segments from top to bottom, making it easy to share long content in multiple messages. SmartShot automatically detects long images and suggests the best mode.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How does text extraction work?</summary>
+        <div class="answer">
+          <p>After capturing a screenshot, tap <strong>Text</strong> in the preview screen. SmartShot analyzes the web page structure to identify the main article content, then extracts clean text with headings, lists, and quotes preserved. You can switch between Markdown and plain text views, and export as <code>.txt</code> or <code>.md</code> files.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How do I use SmartShot from Safari?</summary>
+        <div class="answer">
+          <p>While browsing in Safari, tap the <strong>Share</strong> button, then select <strong>SmartShot</strong> from the share sheet. The URL will be sent directly to SmartShot. If you don't see SmartShot in the list, scroll to the end and tap <strong>More</strong> to enable it.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Why is my screenshot blank or white?</summary>
+        <div class="answer">
+          <p>This can happen if the page hasn't fully loaded before capture. Try increasing the <strong>Load Wait Time</strong> in Settings. Some pages with heavy JavaScript content may need 2-3 seconds to fully render. Also ensure you have a stable internet connection.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>What does the Expand button do?</summary>
+        <div class="answer">
+          <p><strong>Expand</strong> selects the parent container of the currently selected element. For example, if you selected a paragraph, tapping Expand will select the entire section that contains it. <strong>Siblings</strong> selects all elements at the same level, such as all items in a list or all cards in a row.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does SmartShot work offline?</summary>
+        <div class="answer">
+          <p>SmartShot requires an internet connection to load web pages. However, all capture, splitting, text extraction, and export operations are performed entirely on your device with no server connection needed.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How do I export a PDF with multiple pages?</summary>
+        <div class="answer">
+          <p>After capturing a long screenshot, tap <strong>PDF</strong> in the preview screen. SmartShot automatically splits the image into A4-proportioned pages. Short captures are exported as a single page, while long captures are divided into multiple pages for easy printing.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does SmartShot collect my data?</summary>
+        <div class="answer">
+          <p>No. SmartShot does not collect, store, or transmit any personal data. All operations are performed locally on your device. No analytics, no tracking, no ads. See our <a href="privacy.html">Privacy Policy</a> for details.</p>
+        </div>
+      </details>
+    </div>
+
+    <h2>System Requirements</h2>
+    <p>SmartShot requires <strong>iOS 17.0</strong> or later. Compatible with iPhone and iPad.</p>
+
+    <h2>Known Limitations</h2>
+    <ul>
+      <li>Pages that require login cannot be captured without first signing in within the built-in browser.</li>
+      <li>Some websites with strict Content Security Policy may block JavaScript injection, which can affect block detection.</li>
+      <li>Very large pages (over 20,000 pixels tall) may take longer to capture and produce large files.</li>
+    </ul>
+
+    <div class="contact-card">
+      <h3>Still need help?</h3>
+      <p>We typically respond within 24 hours.</p>
+      <a href="mailto:support@example.com" class="contact-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Email Support
+      </a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+    </div>
+    <p>&copy; 2024 SmartShot. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
